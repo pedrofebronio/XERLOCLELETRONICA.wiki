@@ -1,4 +1,5 @@
 Welcome to the XERLOCLELETRONICA wiki!
+teste
 
 <!DOCTYPE html>
 <html>
